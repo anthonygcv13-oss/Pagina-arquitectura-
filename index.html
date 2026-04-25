@@ -1,0 +1,1565 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Arquitectura Venezolana: historia, obras y figuras destacadas." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href=HTML5\imagenes\damaged-venezuela-flag-flag-venezuela-with-grunge-texture-independence-day-banner-poster-template-national-flag-venezuela-with-coat-arms-national-flag-venezuela-drawn-in-ink-vector.jpg type="image/png">
+    <title>Arquitectura Venezolana</title>
+    
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #f8f8f8;
+        padding-top: 0px;
+        scroll-behavior: smooth; 
+    }
+
+    header {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 1000;
+        flex-wrap: wrap;
+        height: 90px;
+        background: linear-gradient(90deg, #072638 , #1b3c5c , #072638 );
+        padding: 0 40px 0 20px;
+        border-bottom: 5px solid transparent;
+        border-image: linear-gradient(90deg, #d6d5d2,#4e565a ,#d6d5d2 );
+        border-image-slice: 5;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        animation: borderFlow 6s linear infinite;
+    }
+
+    @keyframes borderFlow {
+        0%, 100% { border-image-source: linear-gradient(90deg, #d6d5d2,#4e565a ,#d6d5d2 ); }
+        50% { border-image-source: linear-gradient(90deg, #4e565a, #d6d5d2, #4e565a); }
+    }
+
+    .logo-titulo {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+        background: transparent;
+        border: none;
+    }
+
+    .logo:hover {
+        transform: rotate(10deg) scale(1.05);
+    }
+
+    .titulo-desktop {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        line-height: 1.2;
+        align-items: center;
+    }
+
+    .titulo-desktop h1 {
+        font-size: clamp(1.6rem, 3vw, 2.5rem);
+        margin: 0;
+        color: white;
+        text-align: left;
+        white-space: nowrap;
+        text-shadow: 0 0 8px rgba(255,255,255,0.2);
+        transition: color 0.3s ease, text-shadow 0.3s ease;
+        cursor: default;
+    }
+
+    .titulo-desktop h1:hover {
+        color: #4e565a(250, 247, 243, 0.8);
+        text-shadow: 0 0 12px rgba(255, 255, 255, 0.5);
+    }
+
+    .titulo-desktop hr {
+        border: 1px solid white;
+        width: 100%;
+        margin: 1px 0;
+        font-weight: normal;
+    }
+
+    .titulo-desktop h4 {
+        font-size: clamp(0.9rem, 1.3vw, 1.3rem);
+        margin-top: 4px;
+        color: white;
+        text-align: left;
+        font-weight: normal;
+        white-space: nowrap;
+    }
+
+    .titulo-mobile {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        line-height: 1;
+    }
+
+    .titulo-mobile h1 {
+        font-size: 1.6rem;
+        margin: 0;
+        color: white;
+        text-align: left;
+        font-weight: bold;
+        line-height: 1.2;
+        text-shadow: 0 0 8px rgba(255,255,255,0.2);
+        transition: color 0.3s ease, text-shadow 0.3s ease;
+        cursor: default;
+    }
+
+    .titulo-mobile h1:hover {
+        color: #4e565a(250, 247, 243, 0.8);
+        text-shadow: 0 0 12px rgba(255, 255, 255, 0.5);
+    }
+
+    .titulo-mobile h1 span {
+        display: block;
+        font-weight: normal;
+        font-size: 1.2rem;
+        margin-top: 2px;
+        color: rgba(255, 255, 255, 0.9);
+    }
+
+    .titulo-mobile hr {
+        display: none;
+    }
+
+    .navbar {
+        display: flex;
+        align-items: center;
+        position: relative;
+    }
+
+    .nav-links.desktop {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links.desktop a {
+        text-decoration: none;
+        color: white;
+        font-weight: 600;
+        font-size: 1em;
+        background-color: transparent;
+        padding: 12px 20px;
+        border-radius: 25px;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+        overflow: hidden;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 247, 231, 0.15);
+        letter-spacing: 0.5px;
+    }
+
+    .nav-links.desktop a::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, rgba(255,247,231,0.1), rgba(78,86,90,0.2));
+        transform: translateX(-100%);
+        transition: transform 0.6s ease;
+        z-index: -1;
+    }
+
+    .nav-links.desktop a:hover::before {
+        transform: translateX(0);
+    }
+
+    .nav-links.desktop a:hover {
+        background-color: rgba(255, 247, 231, 0.05);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        border-color: rgba(255, 247, 231, 0.3);
+        color: #fff7e7;
+    }
+
+    .hamburger {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 32px;
+        height: 24px;
+        cursor: pointer;
+        z-index: 1001;
+        padding: 5px;
+        transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    }
+
+    .hamburger div {
+        height: 3px;
+        width: 100%;
+        background: linear-gradient(90deg, #fff7e7, #f8f8f8, #fff7e7);
+        border-radius: 4px;
+        transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        box-shadow: 0 0 5px rgba(255, 247, 231, 0.5);
+    }
+
+    .hamburger.active {
+        background: rgba(7, 38, 56, 0.9);
+    }
+
+    .hamburger.active div:nth-child(1) {
+        transform: rotate(45deg) translate(7px, 7px);
+        background: linear-gradient(90deg, #f8f8f8, #ffffff);
+    }
+
+    .hamburger.active div:nth-child(2) {
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+
+    .hamburger.active div:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+        background: linear-gradient(90deg, #ffffff, #f8f8f8);
+    }
+
+    .nav-links.mobile {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        max-width: 400px;
+        height: 100vh;
+        background: linear-gradient(135deg, 
+            rgba(7, 38, 56, 0.95) 0%,
+            rgba(27, 60, 92, 0.95) 50%,
+            rgba(7, 38, 56, 0.95) 100%),
+            url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,247,231,0.03)"/></svg>');
+        padding: 120px 0 40px 0;
+        transition: right 0.6s cubic-bezier(0.77, 0.2, 0.05, 1.0);
+        box-shadow: -5px 0 40px rgba(0, 0, 0, 0.5);
+        z-index: 999;
+        overflow-y: auto;
+        backdrop-filter: blur(10px);
+    }
+
+    .nav-links.mobile.show {
+        right: 0;
+        animation: menuSlideIn 0.6s ease-out;
+    }
+
+    @keyframes menuSlideIn {
+        0% {
+            right: -100%;
+            opacity: 0;
+        }
+        100% {
+            right: 0;
+            opacity: 1;
+        }
+    }
+
+    .nav-links.mobile a {
+        background: transparent;
+        padding: 22px 35px;
+        border-radius: 0;
+        margin: 20px 10px 10px;
+        text-align: left;
+        font-size: 1.3rem;
+        border: none;
+        border-left: 5px solid transparent;
+        transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        position: relative;
+        overflow: hidden;
+        color: #f8f8f8;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        text-decoration: none;
+    }
+
+    .nav-links.mobile a::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,247,231,0.1), transparent);
+        transition: left 0.6s ease;
+        z-index: -1;
+    }
+
+    .nav-links.mobile a::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(255,247,231,0.4), transparent);
+    }
+
+    .nav-links.mobile a i {
+        font-size: 1.5rem;
+        width: 30px;
+        text-align: center;
+        transition: transform 0.3s ease;
+    }
+
+    .nav-links.mobile a:hover {
+        background: linear-gradient(90deg, 
+            rgba(255,247,231,0.1) 0%,
+            rgba(78,86,90,0.2) 50%,
+            rgba(255,247,231,0.1) 100%);
+        padding-left: 45px;
+        border-left: 5px solid #f8f8f8;
+        transform: translateX(10px);
+        box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .nav-links.mobile a:hover i {
+        transform: scale(1.2) rotate(10deg);
+        color: #ffd166;
+    }
+
+    .nav-links.mobile a:hover::before {
+        left: 100%;
+    }
+
+    .menu-header {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: 30px 20px 50px 20px;
+        text-align: center;
+        background: linear-gradient(90deg, 
+            rgba(7,38,56,0.9) 0%,
+            rgba(27,60,92,0.9) 50%,
+            rgba(7,38,56,0.9) 100%);
+        border-bottom: 3px solid #f8f8f8;
+        z-index: 2;
+    }
+
+    .menu-header h3 {
+        color: #f8f8f8;
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .menu-header p {
+        color: rgba(255,247,231,0.8);
+        font-size: 1rem;
+    }
+
+    .menu-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.7);
+        z-index: 998;
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        backdrop-filter: blur(8px);
+    }
+
+    .menu-overlay.active {
+        display: block;
+        opacity: 1;
+        animation: fadeIn 0.4s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    hr {
+        border: 1px solid #072638;
+        width: 100%;
+        margin: 0 auto 5px auto;
+    }
+
+    #inicio, #introduccion, #galeria, #contacto {
+        scroll-margin-top: 100px;
+    }
+
+    article {
+        position: relative;
+        width: 100%;
+        padding: 100px 20px;
+        margin-top: 90px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        color: #072638;
+        overflow: hidden;
+        min-height: 70vh;
+    }
+
+    article::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 110%;
+        height: 110%;
+        background-image: url("HTML5/imagenes/paseo-los-Proceres.jpg");
+        background-size: cover;
+        background-position: center center;
+        filter: blur(8px) brightness(1.1);
+        transform: translate(-50%, -50%) scale(1.1);
+        z-index: 0;
+    }
+
+    article::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(255, 255, 255, 0.5);
+        z-index: 1;
+    }
+
+    article * {
+        position: relative;
+        z-index: 2;
+    }
+
+    article img {
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid #072638;
+        box-shadow: 0 20px 20px rgba(0, 0, 0, 0.35), 0 10px 6px rgba(0, 0, 0, 0.25);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+            
+    article img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    article h2 {
+        color: #072638;
+        margin-top: 30px;
+        font-size: clamp(2rem, 4vw, 3em);
+    }
+
+    article hr {
+        border: 1px solid #072638;
+        width: 50%;
+        margin: 0 auto 5px auto;
+    }
+
+    article h4 {
+        color: #072638;
+        margin-top: 10px;
+        font-size: clamp(0.9rem, 2vw, 1em);
+        max-width: 90%;
+    }
+
+    .carrusel {
+        position: relative;
+        width: 100%;
+        max-width: 500px;
+        aspect-ratio: 4 / 3;
+        border-radius: 20px;
+        overflow: hidden;
+        border: 3px solid #f8f8f8;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+        margin: 20px auto;
+    }
+
+    .carrusel img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: none;
+        transition: .5s ease-in-out;
+    }
+
+    .carrusel img.activa {
+        display: block;
+        animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0.7; transform: scale(1.05); }
+        to { opacity: 1; transform: scale(1); }
+    }
+
+    .btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(0,0,0,.7);
+        color: white;
+        border: none;
+        font-size: 1.8rem;
+        width: 45px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        border-radius: 50%;
+        z-index: 10;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(5px);
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .prev {
+        left: 15px;
+    }
+
+    .next {
+        right: 15px;
+    }
+
+    .btn:hover {
+        background: rgba(0,0,0,0.9);
+        transform: translateY(-50%) scale(1.15);
+        box-shadow: 0 0 20px rgba(255,255,255,0.3);
+    }
+
+    .indicadores {
+        position: absolute;
+        bottom: 20px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        z-index: 15;
+    }
+
+    .indicadores .punto {
+        width: 14px;
+        height: 14px;
+        background-color: rgba(255,255,255,0.4);
+        border-radius: 50%;
+        transition: all 0.3s;
+        cursor: pointer;
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .indicadores .punto:hover {
+        transform: scale(1.3);
+        background-color: rgba(255,255,255,0.8);
+    }
+
+    .indicadores .punto.activo {
+        background-color: #f8f8f8;
+        transform: scale(1.3);
+        box-shadow: 0 0 10px rgba(255, 247, 231, 0.8);
+    }
+
+    .contenido-introduccion {
+        width: 100%;
+        min-height: 600px;
+        background: linear-gradient(135deg, #4e565a, #3a4145, #4e565a);
+        color: white;
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 60px 40px;
+        margin-bottom: 60px;
+        flex-wrap: wrap;
+        overflow: hidden;
+    }
+
+    .contenido-introduccion .texto {
+        flex: 1;
+        text-align: justify;
+        min-width: 300px;
+        background: rgba(255, 247, 231, 0.05);
+        padding: 25px;
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 247, 231, 0.1);
+        margin-right: 40px;
+    }
+
+    .contenido-introduccion h2 {
+        color: #f8f8f8;
+        font-size: clamp(3rem, 5vw, 4em);
+        margin-bottom: 25px;
+        text-align: center;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .contenido-introduccion p {
+        font-size: clamp(1rem, 2vw, 1.3em);
+        line-height: 1.8;
+        margin-bottom: 20px;
+        color: #f8f8f8;
+    }
+
+    .contenido-introduccion hr {
+        border: 1px solid #f8f8f8;
+        width: 100%;
+        margin: 20px auto;
+        opacity: 0.5;
+    }
+
+    .cuadro1 {
+        width: 100%;
+        background-color: #f8f8f8;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .cuadro1 h2 {
+        color: #072638;
+        margin-bottom: 10px;
+        font-size: clamp(3rem, 5vw, 4em);
+    }
+
+    .cuadro1 hr {
+        border: 1px solid #072638;
+        width: 50%;
+        margin: 0 auto 20px auto;
+    }
+
+    .cuadro1 .galeria hr {
+        border: 1px solid #072638;
+        width: 100%;
+        margin: 0 auto 0 auto;
+    }
+
+    .galeria {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px; 
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .galeria .titulo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 250px;
+        margin-bottom: 20px;
+    }
+
+    .galeria img {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        border: 4px solid #072638;
+        object-fit: cover;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .galeria img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .galeria h3 {
+        margin-top: 25px;
+        color: #072638;
+        font-size: clamp(1.2em, 2vw, 1.4em);
+        text-align: center;
+        min-height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .galeria button {
+        margin-top: 10px;
+        padding: 10px 20px;
+        font-size: clamp(0.9rem, 1.5vw, 1.1em);
+        color: white;
+        background-color: #072638;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s, transform 0.2s;
+        width: 180px;
+    }
+
+    .galeria button:hover {
+        background-color: #1c3c5e;
+        transform: scale(1.05);
+    }
+
+    .cuadro2 {
+        background-color: #4e565a;
+        width: 100%;
+        padding: 60px 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .form-container {
+        width: 100%;
+        max-width: 1000px;
+        background: linear-gradient(180deg, rgba(255,247,231,0.06), rgba(255,247,231,0.02));
+        padding: 28px;
+        border-radius: 20px;
+        border: 2px solid rgba(255,247,231,0.06);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+    }
+
+    .form-container h2 {
+        color: #072638;
+        font-size: clamp(3rem, 5vw, 4em);
+        margin-bottom: 6px;
+        text-align: center;
+    }
+
+    .form-container hr {
+        border: 1px solid #072638;
+        width: 30%;
+        margin: 6px auto 18px auto;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .row {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    .row input[type="text"],
+    .row input[type="email"],
+    select,
+    textarea,
+    .row input[type="file"] {
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 10px;
+        border: 2px solid #072638;
+        background-color: f8f8f8;
+        color: #072638;
+        font-size: 1em;
+        outline: none;
+    }
+
+    textarea {
+        min-height: 140px;
+        resize: vertical;
+        padding-top: 12px;
+    }
+
+    select {
+        appearance: none;
+        -webkit-appearance: none;
+    }
+
+    .file-row {
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .file-row input[type="file"] {
+        width: 65%;
+        background-color: #f8f8f8;
+    }
+
+    button[type="submit"] {
+        padding: 12px 22px;
+        border-radius: 10px;
+        border: none;
+        background-color: #072638;
+        color: white;
+        font-size: 1.05em;
+        cursor: pointer;
+        box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button[type="submit"]:hover {
+        background-color: #1c3c5e;
+        transform: scale(1.05);
+    }
+
+    .form-msg {
+        color: f8f8f8;
+        text-align: center;
+        margin-top: 8px;
+        min-height: 22px;
+    }
+
+        /* Footer */
+        footer {
+            background-color: #072638;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        footer h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        
+        .footer-links a {
+            color: #a0c8ff;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        .copyright {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #a0c8ff;
+        }
+
+
+
+
+    @media (max-width: 1024px) {
+        header {
+            padding: 0 25px;
+        }
+        
+        .nav-links.desktop {
+            gap: 6px;
+        }
+        
+        .nav-links.desktop a {
+            padding: 10px 16px;
+            font-size: 0.95em;
+        }
+        
+        .contenido-introduccion {
+            padding: 50px 30px;
+        }
+        
+        .contenido-introduccion .texto {
+            margin-right: 30px;
+        }
+        
+        .carrusel {
+            max-width: 450px;
+        }
+        
+        .galeria {
+            gap: 35px;
+        }
+        
+        .galeria .titulo {
+            width: 220px;
+        }
+        
+        .galeria img {
+            width: 160px;
+            height: 160px;
+        }
+    }
+
+    @media (max-width: 900px) {
+        .galeria {
+            gap: 30px;
+        }
+        
+        .galeria .titulo {
+            width: 200px;
+        }
+        
+        .galeria img {
+            width: 150px;
+            height: 150px;
+        }
+        
+        .galeria h3 {
+            min-height: 55px;
+            font-size: 1.1em;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .titulo-desktop {
+            display: none;
+        }
+        
+        .titulo-mobile {
+            display: flex;
+        }
+        
+        .logo {
+            width: 60px;
+            height: 60px;
+        }
+        
+        .logo-titulo {
+            gap: 10px;
+        }
+        
+        .nav-links.desktop {
+            display: none;
+        }
+        
+        .hamburger {
+            display: flex;
+        }
+        
+        header {
+            height: 85px;
+            padding: 0 20px;
+        }
+        
+        article {
+            padding: 80px 15px;
+            margin-top: 85px;
+        }
+        
+        article img {
+            width: 200px;
+            height: 200px;
+        }
+        
+        .contenido-introduccion {
+            flex-direction: column;
+            padding: 40px 20px;
+            gap: 30px;
+        }
+        
+        .contenido-introduccion .texto {
+            margin-right: 0;
+            min-width: 100%;
+        }
+        
+        .carrusel {
+            max-width: 100%;
+        }
+        
+        .galeria {
+            gap: 25px;
+            justify-content: center;
+        }
+        
+        .galeria .titulo {
+            width: 170px;
+            margin-bottom: 15px;
+        }
+        
+        .galeria img {
+            width: 140px;
+            height: 140px;
+            
+        }
+        
+        .galeria h3 {
+            margin-top: 20px;
+            font-size: 1em;
+            min-height: 50px;
+        }
+        
+        .galeria button {
+            width: 160px;
+            padding: 9px 18px;
+            font-size: 0.95em;
+        }
+        
+        .nav-links.mobile {
+            width: 320px;
+        }
+        
+        .nav-links.mobile a {
+            padding: 18px 30px;
+            font-size: 1.2rem;
+        }
+        
+        .menu-header {
+            padding: 20px 25px;
+        }
+        
+        .file-row input[type="file"] {
+            width: 100%;
+        }
+        
+        button[type="submit"] {
+            width: 100%;
+        }
+    }
+
+    @media (max-width: 680px) {
+        .galeria {
+            gap: 20px;
+        }
+        
+        .galeria .titulo {
+            width: 160px;
+        }
+        
+        .galeria img {
+            width: 130px;
+            height: 130px;
+        }
+        
+        .galeria h3 {
+            min-height: 45px;
+            font-size: 0.95em;
+        }
+        
+        .galeria button {
+            width: 150px;
+            padding: 8px 16px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .galeria {
+            gap: 15px;
+        }
+        
+        .galeria .titulo {
+            width: 150px;
+        }
+        
+        .galeria img {
+            width: 120px;
+            height: 120px;
+        }
+        
+        .galeria h3 {
+            min-height: 40px;
+            font-size: 0.9em;
+        }
+        
+        .galeria button {
+            width: 140px;
+            padding: 7px 14px;
+            font-size: 0.9em;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .titulo-mobile h1 {
+            font-size: 1.3rem;
+        }
+        
+        .titulo-mobile h1 span {
+            font-size: 1rem;
+        }
+        
+        header {
+            height: 80px;
+            padding: 0 15px;
+        }
+        
+        .logo {
+            width: 50px;
+            height: 50px;
+        }
+        
+        .logo-titulo {
+            gap: 8px;
+        }
+        
+        .hamburger {
+            width: 36px;
+            height: 26px;
+        }
+        
+        .nav-links.mobile {
+            width: 280px;
+        }
+        
+        .nav-links.mobile a {
+            padding: 16px 25px;
+            font-size: 1.1rem;
+            gap: 15px;
+        }
+        
+        .menu-header {
+            padding: 15px 45px 15px 20px;
+        }
+        
+        article {
+            padding: 60px 15px;
+            margin-top: 80px;
+        }
+        
+        article img {
+            width: 160px;
+            height: 160px;
+        }
+        
+        article h2 {
+            font-size: 1.8rem;
+        }
+        
+        .contenido-introduccion {
+            padding: 30px 15px;
+        }
+        
+        .contenido-introduccion .texto {
+            padding: 20px;
+        }
+        
+        .galeria {
+            gap: 55px;
+        }
+        
+        .galeria .titulo {
+            width: 140px;
+        }
+        
+        .galeria img {
+            width: 180px;
+            height: 180px;
+        }
+        
+        .galeria h3 {
+            margin-top: 15px;
+            min-height: 35px;
+            font-size: 1em;
+        }
+        
+        .galeria button {
+            width: 130px;
+            padding: 6px 12px;
+            font-size: 1.2em;
+        }
+        
+        .form-container {
+            padding: 18px;
+        }
+        
+        .row {
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        footer h3 {
+            font-size: 0.9rem;
+        }
+    }
+
+    @media (max-width: 400px) {
+        .galeria {
+            gap: 10px;
+        }
+        
+        .galeria .titulo {
+            width: 130px;
+        }
+        
+        .galeria img {
+            width: 100px;
+            height: 100px;
+        }
+        
+        .galeria h3 {
+            min-height: 30px;
+            font-size: 0.8em;
+        }
+        
+        .galeria button {
+            width: 120px;
+            padding: 5px 10px;
+            font-size: 0.8em;
+        }
+    }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo-titulo">
+            <img src=HTML5\imagenes\logo.png alt="Logo Ciudad" class="logo">
+            
+            <div class="titulo-desktop">
+                <h1>Arquitectura Venezolana</h1>
+            </div>
+
+            <div class="titulo-mobile">
+                <h1>Arquitectura Venezolana<br><span>"Un espejo de nuestra historia"</span></h1>
+            </div>
+        </div>
+
+        <div class="navbar">
+            <div class="nav-links desktop" id="navLinksDesktop">
+                <a href="#inicio">Portada</a>
+                <a href="#introduccion">Introducción</a>
+                <a href="#galeria">Galería</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            
+            <div class="nav-links mobile" id="navLinksMobile">
+                <div class="menu-header">
+                    <h3><i class="fas fa-landmark"></i> Arquitectura Venezolana</h3>
+                    <p>Explora nuestra arquitectura</p>
+                </div>
+                
+                <a href="#inicio" onclick="navigateToSection('inicio')">
+                    <i class="fas fa-home"></i>
+                    <span>Portada</span>
+                </a>
+                <a href="#introduccion" onclick="navigateToSection('introduccion')">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Introducción</span>
+                </a>
+                <a href="#galeria" onclick="navigateToSection('galeria')">
+                    <i class="fas fa-images"></i>
+                    <span>Galería</span>
+                </a>
+                <a href="#contacto" onclick="navigateToSection('contacto')">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contacto</span>
+                </a>
+                
+                <div style="padding: 20px; text-align: center; margin-top: auto; border-top: 1px solid rgba(255,247,231,0.2);">
+                    <p style="color: rgba(255,247,231,0.7); font-size: 0.9rem;">
+                        <i class="fas fa-info-circle"></i> Desliza para explorar más
+                    </p>
+                </div>
+            </div>
+            
+            <div class="menu-overlay" id="menuOverlay" onclick="closeMenu()"></div>
+        </div>
+    </header>
+
+    <article id="inicio">
+        <img src=HTML5\imagenes\paseo-los-Proceres.jpg alt="Paseo Los Próceres, Caracas">
+        <h2>Arquitectura Venezolana</h2>
+        <hr>
+        <h4>“La arquitectura venezolana, un espejo de nuestra historia y un lienzo de nuestro futuro.”</h4>
+
+    </article>
+
+    <div class="contenido-introduccion" id="introduccion">
+        <div class="texto">
+            <h2>Introducción</h2>
+            <hr>
+            <p> 
+                La arquitectura venezolana es un reflejo vibrante de la diversidad cultural, histórica y geográfica del país. 
+                Desde las construcciones coloniales con influencia española hasta las propuestas modernas de vanguardia, 
+                el paisaje urbano y rural de Venezuela combina tradición y contemporaneidad. 
+                Obras emblemáticas como la Ciudad Universitaria de Caracas —Patrimonio Mundial de la UNESCO— conviven con 
+                la arquitectura vernácula de los Andes, los llanos y el Caribe, mostrando una identidad arquitectónica 
+                que evoluciona con creatividad y respeto por el entorno.
+            </p>
+            <p>
+                Esta rica herencia arquitectónica abarca desde las construcciones precolombinas hasta las obras contemporáneas, 
+                pasando por el barroco colonial, el neoclásico republicano y el modernismo del siglo XX.
+            </p>
+        </div>
+
+        <div class="carrusel" id="carruselIntro" onmouseover="pausar('intro')" onmouseout="reanudar('intro')">
+            <button class="btn prev" onclick="cambiar('intro',-1)">❮</button>
+            <button class="btn next" onclick="cambiar('intro',1)">❯</button>
+
+            <img src=HTML5\imagenes\unnamed.jpg class="activa" alt="Obra representativa de arquitectura venezolana 1">
+            <img src=HTML5\imagenes\paseo-los-Proceres.jpg alt="Paseo Los Próceres, Caracas">
+            <img src=HTML5\imagenes\capitolio.jpg alt="Capitolio de Venezuela">
+            <img src=HTML5\imagenes\12a-arco-de-triunfo-de-carabobojpg-17987.jpg alt="Arco de Triunfo de Carabobo">
+
+            <div class="indicadores" id="indicadoresIntro"></div>
+        </div>
+    </div>
+
+    <div class="cuadro1" id="galeria"> 
+        <h2>Galería</h2>
+        <hr>
+        <div class="galeria">
+            <div class="titulo">
+                <img src=HTML5\imagenes\capitolio.jpg alt="Capitolio">
+                <h3>Historia y Evolución</h3>
+                <hr>
+                <a href=index-historia.html><button>Ver Más</button></a>
+            </div>
+
+            <div class="titulo">
+                <img src=HTML5\imagenes\carlos-raul-villanueva-y-juan-pedro-posani.jpg alt="Carlos Raúl Villanueva y Juan Pedro Posani">
+                <h3>Arquitectos y Figuras Destacadas</h3>
+                <hr>
+                <a href=index-arquitectos.html><button>Ver Más</button></a>
+            </div>
+
+            <div class="titulo">
+                <img src=HTML5\imagenes\arco.jpg alt="Arco de Triunfo de Carabobo">
+                <h3>Obras Emblemáticas</h3>
+                <hr>
+                <a href=obras.html><button>Ver Más</button></a>
+            </div>
+
+            <div class="titulo">
+                <img src=HTML5\imagenes\Iglesia_de_Piedra,_Mucuchies.jpg alt="Iglesia de Piedra, Mucuchíes">
+                <h3>Regiones y Estilos Locales</h3>
+                <hr>
+                <a href=Regiones-y-Estilos-locales-Final.html><button>Ver Más</button></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="cuadro2" id="contacto">
+        <div class="form-container">
+            <h2>Contacto</h2>
+            <hr>
+            <form id="contactForm" novalidate>
+                <div class="row">
+                    <input type="text" name="name" id="name" placeholder="Nombre completo *" required>
+                    <input type="email" name="email" id="email" placeholder="Correo electrónico *" required>
+                </div>
+
+                <select name="asunto" id="asunto" aria-label="Asunto">
+                    <option value="">-- Seleccione un asunto --</option>
+                    <option value="consulta">Consulta</option>
+                    <option value="colaboracion">Colaboración</option>
+                    <option value="sugerencia">Sugerencia</option>
+                    <option value="otro">Otro</option>
+                </select>
+
+                <textarea name="message" id="message" placeholder="Escribe tu mensaje aquí... " required></textarea>
+
+                <div class="row file-row">
+                    <input type="file" name="archivo" id="archivo" accept="image/*,application/pdf">
+                    <button type="submit">Enviar</button>
+                </div>
+
+                <p class="form-msg" id="formMsg" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+
+       <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3><i class="fas fa-landmark"></i> Patrimonio Arquitectónico Venezolano</h3>
+                <p>La arquitectura venezolana es un testimonio vivo de la historia, cultura y diversidad del país. Preservarla es responsabilidad de todos.</p>
+                
+                <div class="footer-links">
+                    <a href="#"><i class="fas fa-book"></i> Bibliografía</a>
+                    <a href="#"><i class="fas fa-map-marked-alt"></i> Sitios de interés</a>
+                    <a href="#"><i class="fas fa-images"></i> Galería</a>
+                    <a href="#"><i class="fas fa-envelope"></i> Contacto</a>
+                </div>
+                
+                <div class="copyright">
+                    <p>© 2023 - Arquitectura Venezolana | Diseñado para fines educativos</p>
+                    <p>Iconos por FontAwesome | Imágenes por Unsplash</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    let carruseles = {};
+
+    function navigateToSection(sectionId) {
+        const section = document.getElementById(sectionId);
+        if (section) {
+            closeMenu();
+            
+            section.scrollIntoView({ 
+                behavior: 'smooth',
+                block: 'start'
+            });
+            
+            section.style.boxShadow = '0 0 0 5px rgba(255, 247, 231, 0.5)';
+            section.style.transition = 'box-shadow 0.5s ease';
+            
+            setTimeout(() => {
+                section.style.boxShadow = 'none';
+            }, 1500);
+        }
+    }
+
+    let menuOpen = false;
+    const hamburger = document.getElementById('hamburger');
+    const navMobile = document.getElementById('navLinksMobile');
+    const overlay = document.getElementById('menuOverlay');
+
+    function toggleMenu() {
+        menuOpen = !menuOpen;
+        
+        if (menuOpen) {
+            hamburger.classList.add('active');
+            navMobile.classList.add('show');
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden'; 
+        } else {
+            closeMenu();
+        }
+    }
+
+    function closeMenu() {
+        menuOpen = false;
+        hamburger.classList.remove('active');
+        navMobile.classList.remove('show');
+        overlay.classList.remove('active');
+        document.body.style.overflow = ''; 
+    }
+
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape' && menuOpen) {
+            closeMenu();
+        }
+    });
+
+    function adjustMenu() {
+        const navDesktop = document.getElementById('navLinksDesktop');
+        if (window.innerWidth <= 768) {
+            navDesktop.style.display = 'none';
+            document.querySelector('.titulo-desktop').style.display = 'none';
+            document.querySelector('.titulo-mobile').style.display = 'flex';
+        } else {
+            navDesktop.style.display = 'flex';
+            document.querySelector('.titulo-desktop').style.display = 'flex';
+            document.querySelector('.titulo-mobile').style.display = 'none';
+            closeMenu();
+        }
+    }
+
+    window.addEventListener('load', adjustMenu);
+    window.addEventListener('resize', adjustMenu);
+
+    document.querySelectorAll('.nav-links.mobile a, .nav-links.desktop a').forEach(link => {
+        const href = link.getAttribute('href');
+        if (href && href.startsWith('#')) {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const sectionId = href.substring(1);
+                navigateToSection(sectionId);
+            });
+        }
+    });
+
+  
+    function iniciarCarrusel(id) {
+        const cont = document.getElementById("carrusel" + id);
+        const imgs = cont.querySelectorAll("img");
+        const ind = document.getElementById("indicadores" + id);
+
+        carruseles[id] = {indice: 0, imagenes: imgs, puntos: [], intervalo: null};
+
+        imgs.forEach((img, i) => {
+            const p = document.createElement("div");
+            p.className = "punto" + (i === 0 ? " activo" : "");
+            p.onclick = () => irA(id, i);
+            ind.appendChild(p);
+            carruseles[id].puntos.push(p);
+        });
+
+        carruseles[id].intervalo = setInterval(() => cambiar(id, 1), 4000);
+    }
+
+    function cambiar(id, dir) {
+        const c = carruseles[id];
+        c.imagenes[c.indice].classList.remove("activa");
+        c.puntos[c.indice].classList.remove("activo");
+        c.indice = (c.indice + dir + c.imagenes.length) % c.imagenes.length;
+        c.imagenes[c.indice].classList.add("activa");
+        c.puntos[c.indice].classList.add("activo");
+    }
+
+    function irA(id, num) {
+        const c = carruseles[id];
+        c.imagenes[c.indice].classList.remove("activa");
+        c.puntos[c.indice].classList.remove("activo");
+        c.indice = num;
+        c.imagenes[c.indice].classList.add("activa");
+        c.puntos[c.indice].classList.add("activo");
+    }
+
+    function pausar(id) {
+        if(carruseles[id] && carruseles[id].intervalo) {
+            clearInterval(carruseles[id].intervalo);
+        }
+    }
+
+    function reanudar(id) {
+        if(carruseles[id]) {
+            clearInterval(carruseles[id].intervalo);
+            carruseles[id].intervalo = setInterval(() => cambiar(id, 1), 4000);
+        }
+    }
+
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const asunto = document.getElementById('asunto').value;
+        const message = document.getElementById('message').value.trim();
+        const msgEl = document.getElementById('formMsg');
+
+        if (!name || !email || !message) {
+            msgEl.textContent = 'Por favor completa los campos obligatorios marcados.';
+            return;
+        }
+
+        msgEl.textContent = '¡Gracias, ' + (name.split(' ')[0] || name) + '! Tu mensaje ha sido recibido.';
+        this.reset();
+    });
+
+    window.onload = () => {
+        adjustMenu();
+        
+        iniciarCarrusel('Intro');
+    };
+    </script>
+</body>
+</html>
